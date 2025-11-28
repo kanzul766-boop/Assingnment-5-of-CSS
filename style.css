@@ -1,0 +1,116 @@
+body {
+    justify-content: center;
+    min-height: 100vh;
+    border-radius: 40px;
+    background: #020024;
+    background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 36%, rgba(0, 212, 255, 1) 69%, rgba(40, 158, 181, 1) 86%);
+    margin: 0%;
+    padding: 50px;
+}
+
+header {
+     margin-top: 20px;
+  margin-bottom: 40px;
+  border: 2px dashed rgb(219, 219, 243);
+  text-transform: uppercase;
+  font-family: elephant;
+  color: rgb(249, 249, 249);
+  text-align: center;
+}
+
+.dummy1 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    box-shadow: rgb(55, 0, 255) -5px 5px, rgba(38, 26, 206, 0.715) -10px 10px, rgba(46, 175, 240, 0.548) -15px 15px, rgba(46, 240, 227, 0.144) -20px 20px, rgba(114, 46, 240, 0.05) -25px 25px;
+    padding: 10px;
+    overflow: scroll;
+    overflow-x: hidden;
+    text-align: center;
+    height: 300px;
+    width: 300px;
+    line-height: 1.5em;
+    border: 3px solid rgb(245, 241, 245);
+    border-radius: 8px;
+    background-image: url(images/images1.jpg);
+    color: rgb(254, 254, 254);
+}
+
+.dummy2 {
+    font-weight: normal;
+    font-family: monospace;
+    box-shadow: rgb(55, 0, 255) -5px 5px, rgba(38, 26, 206, 0.715) -10px 10px, rgba(46, 175, 240, 0.548) -15px 15px, rgba(46, 240, 227, 0.144) -20px 20px, rgba(114, 46, 240, 0.05) -25px 25px;
+    padding: 15px;
+    overflow: scroll;
+    overflow-x: hidden;
+    text-align: center;
+    height: 300px;
+    width: 300px;
+    line-height: 1.5em;
+    border: 3px solid rgb(255, 255, 255);
+    border-radius: 8px;
+    background-image: url(images/image2.jpg);
+    color: rgb(255, 255, 255);
+}
+
+.dummy3 {
+    font-family: 'Courier New', Courier, monospace;
+    box-shadow: rgb(55, 0, 255) -5px 5px, rgba(38, 26, 206, 0.715) -10px 10px, rgba(46, 175, 240, 0.548) -15px 15px, rgba(46, 240, 227, 0.144) -20px 20px, rgba(114, 46, 240, 0.05) -25px 25px;
+    padding: 10px;
+    overflow: scroll;
+    overflow-x: hidden;
+    text-align: center;
+    height: 300px;
+    width: 300px;
+    line-height: 1.5em;
+    border: 3px solid rgb(255, 255, 255);
+    border-radius: 8px;
+    background-image: url(images/image3.jpg);
+    color: rgb(255, 255, 255);
+    */
+}
+
+.wrap {
+     display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+body:hover {
+    background: #EEAECA;
+    background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+    transition: 0.9s;
+}
+
+h1:hover {
+    text-shadow: 5px 0px rgba(0, 0, 255, 0.596);
+    background-color: blanchedalmond;
+    color: rgb(23, 23, 141);
+    transition: 0.9s;
+    transform: scale(1.2);
+    border: 5px double rgba(0, 0, 0, 0.701);
+}
+
+.dummy1:hover {
+    box-shadow: 5px 6px 50px rgb(57, 7, 104);
+    background-image: url(image4.jpg);
+    color: #020024;
+    transition: 0.9s;
+    transform: scale(1.1);
+}
+
+.dummy2:hover {
+    box-shadow: 10px 15px 35px rgb(130, 74, 22);
+    background-image: url(image5.webp);
+    color: #020024;
+    transition: 0.9s;
+    transform: scale(1.1);
+    font-weight: bolder;
+}
+.dummy3:hover{
+     box-shadow: 10px 15px 35px rgb(4, 52, 100);
+  background-image: url(image6.jpg);
+  color: #020024;
+  transform: scale(1.1);
+  transition: 0.9s;
+}
